@@ -46,7 +46,7 @@
 
         <!-- Dependency versions -->
         <junit.version>6.1.3</junit.version>
-        <json-skema.version>0.32.0</json-skema.version>
+        <json-skema.version>0.33.0</json-skema.version>
 
         <!-- Plugin versions -->
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
